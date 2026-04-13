@@ -1,0 +1,19 @@
+{
+  "profile": {
+    "name": "Василий Ибрагимов",
+    "handle": "@vasyaibragimov",
+    "verified": true,
+    "headshot": ""
+  },
+  "theme": "light",
+  "slides": [
+    {
+      "tweets": [
+        {
+          "text": "Хук-слайд",
+          "image": "workspace/YYYY-MM-DD/<slug>/ref/cover-1.png"
+        }
+      ]
+    }
+  ]
+}
